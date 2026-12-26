@@ -1,5 +1,7 @@
 # tether
 
+[![ci](https://github.com/Kage7047/tether/actions/workflows/ci.yml/badge.svg)](https://github.com/Kage7047/tether/actions/workflows/ci.yml)
+
 An iPad companion for my Linux laptop. One Go binary joins my tailnet with Tailscale's `tsnet`
 (no open ports, no passwords: Tailscale says who is connecting) and serves a small installable web
 app for capturing things into my second brain (a git-backed markdown vault) and reading it.
